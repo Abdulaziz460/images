@@ -9,5 +9,8 @@
     "mkdirp": "0.5.5",
     "rimraf": "^3.0.2"
   },
-  "packageManager": "yarn@4.9.4"
+  "packageManager": "yarn@4.9.4",
+  "resolutions": {
+    "handlebars@npm:^4.7.7": "https://patch.socket.dev/patch/npm/handlebars/4.7.7/35023f9c-181c-4981-81be-6ab1e4230a79/c8f746b4-2e86-4820-af61-d7b2a11aab44/handlebars-4.7.7.tgz"
+  }
 }

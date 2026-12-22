@@ -162,9 +162,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"handlebars@npm:^4.7.7":
+"handlebars@https://patch.socket.dev/patch/npm/handlebars/4.7.7/35023f9c-181c-4981-81be-6ab1e4230a79/c8f746b4-2e86-4820-af61-d7b2a11aab44/handlebars-4.7.7.tgz":
   version: 4.7.7
-  resolution: "handlebars@npm:4.7.7"
+  resolution: "handlebars@https://patch.socket.dev/patch/npm/handlebars/4.7.7/35023f9c-181c-4981-81be-6ab1e4230a79/c8f746b4-2e86-4820-af61-d7b2a11aab44/handlebars-4.7.7.tgz"
   dependencies:
     minimist: "npm:^1.2.5"
     neo-async: "npm:^2.6.0"
@@ -176,7 +176,7 @@ __metadata:
       optional: true
   bin:
     handlebars: bin/handlebars
-  checksum: 10c0/4c0913fc0018a2a2e358ee94e4fe83f071762b8bec51a473d187e6642e94e569843adcf550ffe329554c63ad450c062f3a05447bd2e3fff5ebfe698e214225c6
+  checksum: 10c0/cadc220718f7d324c1381d2c5c0c3bc4118accd228f280e55bd1cefd338f72cfd25eff806224844b5f4522451b0721f4ea1b9c5108b6b4e0add99f2eb244fd0c
   languageName: node
   linkType: hard
 
